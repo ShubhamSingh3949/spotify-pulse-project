@@ -1,0 +1,19 @@
+SPOTIFY PULSE — WEAR YOUR RHYTHM
+Verified Project Links & Submission Metadata
+
+Student Name: Shubham Singh
+College: Lovely Professional University
+Department: B.Tech – Computer Science and Engineering
+Domain: Web Development & Brand Experience Design
+Year: 2026
+
+Live Deployed Website (Vercel Production):
+https://spotify-pulse-project.vercel.app
+
+Public GitHub Source Repository:
+https://github.com/ShubhamSingh3949/spotify-pulse-project
+
+Submission Deliverables:
+- Presentation (PPTX): ShubhamSingh_WebDevelopment_SpotifyPULSE_FinalProject.pptx
+- PDF Preview: ShubhamSingh_SpotifyPULSE_Project_Preview.pdf
+- Live Screenshots: Screenshots/ (captured directly from https://spotify-pulse-project.vercel.app)
